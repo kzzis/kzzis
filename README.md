@@ -26,26 +26,10 @@
 
 ### 📌 Featured
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 #### [differ.nvim](https://github.com/kzzis/differ.nvim)
 Neovim plugin for reading code with AI (Claude Code, Codex, API models) — guided tours that step through answers next to the lines they explain.
 
 `Neovim` `Lua`
-
-</td>
-<td width="50%" valign="top">
-
-#### [dotfiles](https://github.com/kzzis/dotfiles)
-macOS setup managed with chezmoi — AstroNvim, kitty, Karabiner (HHKB), mise.
-
-`chezmoi` `Lua` `Shell`
-
-</td>
-</tr>
-</table>
 
 ### 📊 Stats
 
