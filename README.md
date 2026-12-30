@@ -59,12 +59,11 @@ macOS setup managed with chezmoi — AstroNvim, kitty, Karabiner (HHKB), mise.
 ### 📊 Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kzzis&show_icons=true&hide_border=true&theme=catppuccin_mocha&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kzzis&layout=compact&hide_border=true&theme=catppuccin_mocha&langs_count=8" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
 </p>
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kzzis&theme=react-dark&bg_color=1e1e2e&color=cba6f7&line=89b4fa&point=f5c2e7&hide_border=true&area=true" width="100%" />
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
 </p>
 
 <div align="center">
