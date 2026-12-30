@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/kzzis">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+K_;Neovim+%C3%97+AI+tinkerer;Sharing+daily+thoughts+and+tech+things." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+kzzis" alt="Typing SVG" />
 </a>
 
 <p>
