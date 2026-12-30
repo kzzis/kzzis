@@ -16,15 +16,6 @@
 
 </div>
 
-```lua
-local k = {
-  editor  = "Neovim (AstroNvim)",
-  shell   = { "kitty", "chezmoi", "mise" },
-  writes  = { "Lua", "TypeScript", "Go", "C#" },
-  into    = { "reading code with AI", "keyboard-driven workflows" },
-}
-```
-
 ### 🛠️ Stack
 
 <p align="center">
