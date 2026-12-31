@@ -1,9 +1,5 @@
 <div align="center">
 
-<a href="https://github.com/kzzis">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+kzzis" alt="Typing SVG" />
-</a>
-
 <p>
   <img src="https://img.shields.io/badge/editor-Neovim-57A143?style=flat-square&logo=neovim&logoColor=white&labelColor=1e1e2e" />
   <img src="https://img.shields.io/badge/dotfiles-chezmoi-89b4fa?style=flat-square&labelColor=1e1e2e" />
